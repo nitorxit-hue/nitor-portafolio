@@ -21,7 +21,7 @@ window.NITOR_CONFIG = {
      Escribe aquí el ID del video que quieres mostrar en la primera pantalla.
      Si lo dejas vacío, se usa el primer video marcado con featured: true,
      y si no hay ninguno, el primer video de la lista. */
-  featuredId: "JwTngWAtWIE",
+  featuredId: "jCp9GMs1u3E",
 
   /* ---------- CATEGORÍAS / ESTILOS DE EDICIÓN ----------
      key        → identificador que usan los videos en "category".
