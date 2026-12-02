@@ -14,7 +14,7 @@ window.NITOR_CONFIG = {
   socials: {
     instagram: "",
     tiktok: "",
-    youtube: "https://www.youtube.com/@NitorXit"
+    youtube: "https://youtube.com"
   },
 
   /* ---------- VIDEO DESTACADO (HERO) ----------
@@ -101,7 +101,7 @@ window.NITOR_CONFIG = {
 ],
   /* ---------- VIDEOS ----------
      Para añadir un video: duplica una línea y cambia sus datos.
-     id          → ID de YouTube. Ej: youtube.com/shorts/ABC123  →  "ABC123"
+     id          → ID de YouTube. Ej: ://youtube.com  →  "ABC123"
      title       → nombre del proyecto.
      description → breve descripción.
      category    → gaming | ads | instagram | historias
@@ -118,7 +118,7 @@ window.NITOR_CONFIG = {
     { id: "RdzUaIP9hh4", title: "Eugenio Derbez y MrBeast", description: "Storytelling sobre una anécdota viral, con tensión y remate.", category: "historias" },
     { id: "5oL_ahCX1ug", title: "Publicidad random a marcas famosas", description: "Anuncio en clave de humor con cortes rápidos y remates cómicos.", category: "ads" },
     { id: "6SOfE7Ify1Q", title: "Smart TV · Tiendas Daka", description: "Video de producto con textos animados y enfoque en ventas.", category: "ads" },
-    { id: "jCp9GMs1u3E", title: "Prepara tu propio perro caliente", description: "Reel foodie mostrando un local único con ritmo y antojo.", category: "comida" },
+    { id: "jCp9GMs1u3E", title: "Prepara tu propio perro caliente", description: "Reel foodie mostrando un local único con ritmo y antojo.", category: "comida", thumbnail: "assets/1201-ezgif.com-optimize.gif" },
     { id: "p6fhqGRqLAU", title: "El mejor hot dog de Sudamérica", description: "Video gastronómico con tomas de producto y reacciones.", category: "comida" },
     { id: "MKBw7vWapqE", title: "3 lugares para comer perros en Caracas", description: "Ruta foodie con subtítulos dinámicos y recomendaciones.", category: "comida" },
     { id: "DFZKL98E5mo", title: "Casa colonial en La Asunción", description: "Recorrido de propiedad en venta en Isla de Margarita.", category: "inmuebles" },
