@@ -55,7 +55,7 @@ window.NITOR_CONFIG = {
       label: "COMIDA",
       title: "Comida y restaurantes",
       description: "Videos foodie para restaurantes, locales y creadores gastronómicos que abren el apetito desde el primer segundo.",
-      cover: "",
+      cover: "assets/1201-ezgif.com-optimize.gif",
       videoTypes: ["Reseña de restaurante", "Ruta o recomendaciones foodie", "Promoción de menú o local", "Short / Reel gastronómico"]
     },
 
